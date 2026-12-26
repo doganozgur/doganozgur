@@ -1,0 +1,46 @@
+<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" />
+      <stop offset="100%" stop-color="#A371F7" />
+    </linearGradient>
+    <pattern id="dots-dark" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#30363D" />
+    </pattern>
+    <linearGradient id="fade-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="1" />
+      <stop offset="55%" stop-color="#0D1117" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="859" height="175" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="0.5" y="0.5" width="859" height="175" rx="14" fill="#0D1117" />
+    <rect x="420" y="0" width="440" height="176" fill="url(#dots-dark)" />
+    <rect x="420" y="0" width="220" height="176" fill="url(#fade-dark)" />
+
+    <rect x="34" y="34" width="3.5" height="108" rx="1.75" fill="url(#accent-dark)" />
+
+    <text x="56" y="54" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.4">
+      // doganozgur
+    </text>
+
+    <text x="56" y="96" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">
+      Dogan Ozgur
+    </text>
+
+    <text x="56" y="124" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+      Senior Software Engineer <tspan fill="#58A6FF">@ SonicWall</tspan> <tspan fill="#484F58">·</tspan> <tspan fill="#8B949E">Istanbul</tspan>
+    </text>
+
+    <circle cx="61" cy="144" r="3.5" fill="#3FB950" />
+    <text x="73" y="148" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      TypeScript · React · Next.js · GraphQL · AI Workflows
+    </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="175" rx="14" stroke="#30363D" />
+</svg>
